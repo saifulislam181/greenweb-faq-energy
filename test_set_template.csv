@@ -1,0 +1,4 @@
+id,category,origin,in_kb,question,gold_answer,gold_source_url
+EX1,Fees,paraphrase,yes,"EXAMPLE ROW - delete: how do I pay my tuition in instalments?","(short reference answer written from the official USW page)","(official USW page URL)"
+EX2,Visa,friend_log,yes,"EXAMPLE ROW - delete: can I work while on a student visa?","(reference answer)","(URL)"
+EX3,Campus,kb_gap,no,"EXAMPLE ROW - delete: is there a prayer room in the library?","(correct behaviour = say it is not covered / refer to USW, or the real answer if the official page states it)","(URL or 'none')"
